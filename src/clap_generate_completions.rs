@@ -86,7 +86,7 @@ fn install(shell: Shell, command: &mut clap::Command, command_name: &str) -> any
 
 #[derive(Debug, Parser)]
 #[command(about = "Generate shell completions.")]
-pub struct GenerateCompletionOptions {
+pub struct ClapGenerateCompletionOptions {
     #[arg(short = 'o', long = "output")]
     output: Option<PathBuf>,
 
@@ -97,7 +97,7 @@ pub struct GenerateCompletionOptions {
     install: bool,
 }
 
-impl GenerateCompletionOptions {
+impl ClapGenerateCompletionOptions {
     pub fn exec(self, root_command: &mut clap::Command) -> anyhow::Result<()> {
         let shell = self
             .shell

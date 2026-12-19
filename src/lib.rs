@@ -33,7 +33,7 @@ pub use self::async_mutex_map::AsyncMutexMap;
 #[cfg(feature = "clap-generate-completions")]
 mod clap_generate_completions;
 #[cfg(feature = "clap-generate-completions")]
-pub use self::clap_generate_completions::GenerateCompletionOptions;
+pub use self::clap_generate_completions::ClapGenerateCompletionOptions;
 
 use std::mem::ManuallyDrop;
 use std::ops::Deref;
