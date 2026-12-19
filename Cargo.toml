@@ -26,4 +26,4 @@ download-to-path = ["dep:anyhow", "dep:reqwest", "dep:tokio", "tokio/rt", "dep:t
 arc-anyhow-error = ["dep:anyhow"]
 object-version-info = ["dep:anyhow", "dep:object", "object/read_core", "object/pe"]
 async-mutex-map = ["dep:tokio", "tokio/sync"]
-clap-generate-completions = ["dep:clap", "clap/derive", "dep:clap_complete"]
+clap-generate-completions = ["dep:anyhow", "dep:clap", "clap/derive", "dep:clap_complete"]
