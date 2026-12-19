@@ -5,11 +5,13 @@ edition = "2021"
 license = "MIT OR Apache-2.0"
 
 [dependencies]
-anyhow = { version = "1.0.105", optional = true }
+anyhow = { version = "1.0.105", default-features = false, optional = true }
+clap = { version = "4.6.10", default-features = false, optional = true }
+clap_complete = { version = "4.6.12", default-features = false, optional = true }
 object = { version = "0.41.1", default-features = false, optional = true }
 reqwest = { version = "0.13.5", default-features = false, optional = true }
 tokio = { version = "1.54.2", default-features = false, optional = true }
-tracing = { version = "0.1.45", optional = true }
+tracing = { version = "0.1.45", default-features = false, optional = true }
 
 [dev-dependencies]
 tokio = { version = "1.54.2", default-features = false, features = ["macros"] }
@@ -24,3 +26,4 @@ download-to-path = ["dep:anyhow", "dep:reqwest", "dep:tokio", "tokio/rt", "dep:t
 arc-anyhow-error = ["dep:anyhow"]
 object-version-info = ["dep:anyhow", "dep:object", "object/read_core", "object/pe"]
 async-mutex-map = ["dep:tokio", "tokio/sync"]
+clap-generate-completions = ["dep:clap", "clap/derive", "dep:clap_complete"]
